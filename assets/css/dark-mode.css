@@ -253,3 +253,7 @@ body.dark .ingredient-name {
 body.dark .ingredient-desc {
     color: var(--text-muted);
 }
+
+body.dark .form-control::placeholder {
+    color: #fff;
+}

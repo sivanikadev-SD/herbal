@@ -124,29 +124,26 @@
         <div class="nav-logo-icon">🌿</div>Herbal Apothecary
       </a>
       <ul class="nav-links" id="nav-links">
-        <select name="home" id="home">
-          <option value="index.html">Home</option>
+        <select name="home" id="home" class="nav-link"
+          style="background: transparent; border: none;color: var(--primary); font-weight: 600; border-radius: 50px;">
+          <option value="index.html" selected>Home</option>
           <option value="home2.html">Home 2</option>
         </select>
+        <li><a href="pages/about.html">About</a></li>
         <li><a href="pages/shop.html">Shop</a></li>
         <li><a href="pages/categories.html">Categories</a></li>
         <li><a href="pages/blog.html">Blog</a></li>
-        <li><a href="pages/about.html">About</a></li>
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
       <div class="nav-actions">
-        <button id="theme-toggle" class="nav-icon-btn" aria-label="Toggle dark mode"><i class="fas fa-moon moon"></i><i
-            class="fas fa-sun sun"></i></button>
-        <button id="rtl-toggle" class="nav-icon-btn" aria-label="Toggle RTL layout" title="Toggle RTL/LTR"><i
-            class="fas fa-language"></i></button>
+        <a href="pages/login.html" class="btn btn-primary btn-sm">Sign In</a>
         <a href="pages/wishlist.html" class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i></a>
         <a href="pages/cart.html" class="nav-icon-btn" aria-label="Cart" style="position:relative"><i
             class="fas fa-shopping-bag"></i><span class="cart-badge cart-count">0</span></a>
-        <a href="pages/user-dashboard.html" class="btn btn-outline btn-sm"><i class="fas fa-th-large"></i>
-          Dashboard</a>
-        <a href="pages/admin-dashboard.html" class="btn btn-outline btn-sm"
-          style="border-color:var(--accent);color:var(--accent)"><i class="fas fa-cog"></i> Admin</a>
-        <a href="pages/login.html" class="btn btn-primary btn-sm">Sign In</a>
+        <button id="theme-toggle" class="nav-icon-btn" aria-label="Toggle dark mode"><i class="fas fa-moon moon"></i><i
+            class="fas fa-sun sun"></i></button>
+        <button id="rtl-toggle" class="nav-icon-btn" aria-label="Toggle RTL layout" title="Toggle RTL/LTR"><i
+            class="fas fa-arrow-right-arrow-left"></i></button>
         <button class="hamburger" id="hamburger" aria-label="Toggle menu"
           aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
@@ -442,7 +439,7 @@
         <h2 style="color:#fff;margin-bottom:12px">Join the Herbal Community</h2>
         <p style="color:rgba(255,255,255,.8);margin-bottom:32px">Get seasonal herb guides, wellness tips, and exclusive
           discounts delivered to your inbox.</p>
-        <form class="newsletter-form" style="justify-content:center" aria-label="Newsletter signup form">
+        <form class="newsletter-form" aria-label="Newsletter signup form">
           <input type="email" class="form-control" placeholder="your@email.com" required aria-label="Email address"
             style="border-color:rgba(255,255,255,.3);color: #fff;">
           <button type="submit" class="btn btn-accent" data-newsletter>Subscribe <i

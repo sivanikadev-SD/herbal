@@ -148,6 +148,7 @@
         .auth-form-box {
             width: 100%;
             max-width: 440px;
+            padding-top: 32px;
         }
 
         .auth-form-header {
@@ -358,7 +359,7 @@
             </div>
             <div style="position:absolute;top:24px;right:24px;display:flex;gap:8px">
                 <button id="rtl-toggle" class="nav-icon-btn" aria-label="Toggle RTL layout" title="Toggle RTL/LTR">
-                    <i class="fas fa-language"></i>
+                    <i class="fas fa-arrow-right-arrow-left"></i>
                 </button>
                 <button id="theme-toggle" class="nav-icon-btn" aria-label="Toggle dark mode">
                     <i class="fas fa-moon moon"></i><i class="fas fa-sun sun"></i>
@@ -390,6 +391,10 @@
                         <i class="fab fa-facebook" style="color:#1877f2;font-size:1.1rem"></i>
                         Facebook
                     </button>
+                    <button class="social-btn-auth" aria-label="Continue with Apple">
+                        <i class="fab fa-apple" style="color:#1877f2;font-size:1.1rem"></i>
+                        Apple
+                    </button>
                 </div>
 
                 <div class="divider-text">or register with email</div>
@@ -398,7 +403,7 @@
                     <div class="grid-2" style="gap:14px">
                         <div class="form-group" style="margin-bottom:0">
                             <label class="form-label" for="su-fname">First Name</label>
-                            <input type="text" id="su-fname" class="form-control" placeholder="Jane" required
+                            <input type="text" id="su-fname" class="form-control"style="width: 100%;" placeholder="Jane" required
                                 autocomplete="given-name">
                             <div class="form-error"></div>
                         </div>

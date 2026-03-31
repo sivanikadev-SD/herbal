@@ -152,6 +152,8 @@ p {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 32px;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
 }
 
 .grid-3 {
@@ -252,6 +254,7 @@ p {
 .btn-lg {
   padding: 16px 40px;
   font-size: 1rem;
+  justify-content: center;
 }
 
 .btn-loading {
@@ -949,6 +952,10 @@ p {
   transition: all var(--transition);
 }
 
+.form-control::placeholder {
+  color: #fff;
+}
+
 .form-control:focus {
   outline: none;
   border-color: var(--primary);
@@ -997,10 +1004,16 @@ textarea.form-control {
   display: flex;
   gap: 12px;
   max-width: 480px;
+  justify-content: center;
+  margin-left: 60px;
 }
 
 .newsletter-form .form-control {
   flex: 1;
+}
+
+.newsletter-form .form-control::placeholder {
+  color: #fff;
 }
 
 @media(max-width:540px) {
@@ -1345,8 +1358,9 @@ textarea.form-control {
 }
 
 .footer-brand p {
-  font-size: .88rem;
-  opacity: .8;
+  color: var(--secondary);
+  font-size: 0.88rem;
+  opacity: 1;
   margin: 12px 0 20px;
   line-height: 1.7;
 }
@@ -1356,6 +1370,11 @@ textarea.form-control {
   font-size: 1.35rem;
   font-weight: 800;
   color: var(--secondary);
+}
+
+.footer-logo p {
+  color: var(--surface);
+
 }
 
 .footer-heading {

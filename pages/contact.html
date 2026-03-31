@@ -70,29 +70,27 @@
                 <div class="nav-logo-icon">🌿</div>Herbal Apothecary
             </a>
             <ul class="nav-links" id="nav-links">
-                <select name="home" id="home">
+                <select name="home" id="home" class="nav-link"
+                    style="background: transparent;border: none; color: var(--text); ">
                     <option value="../index.html">Home</option>
                     <option value="../home2.html">Home 2</option>
                 </select>
+                <li><a href="about.html">About</a></li>
                 <li><a href="shop.html">Shop</a></li>
                 <li><a href="categories.html">Categories</a></li>
                 <li><a href="blog.html">Blog</a></li>
-                <li><a href="about.html">About</a></li>
                 <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
             <div class="nav-actions">
+                <a href="login.html" class="btn btn-primary btn-sm">Sign In</a>
+                <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i></a>
+                <a href="cart.html" class="nav-icon-btn" style="position:relative"><i
+                        class="fas fa-shopping-bag"></i><span class="cart-badge cart-count">0</span></a>
                 <button id="theme-toggle" class="nav-icon-btn" aria-label="Toggle dark mode"><i
                         class="fas fa-moon moon"></i><i class="fas fa-sun sun"></i></button>
                 <button id="rtl-toggle" class="nav-icon-btn" aria-label="Toggle RTL layout" title="Toggle RTL/LTR"><i
                         class="fas fa-language"></i></button>
-                <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i></a>
-                <a href="cart.html" class="nav-icon-btn" style="position:relative"><i
-                        class="fas fa-shopping-bag"></i><span class="cart-badge cart-count">0</span></a>
-                <a href="user-dashboard.html" class="btn btn-outline btn-sm"><i class="fas fa-th-large"></i>
-                    Dashboard</a>
-                <a href="admin-dashboard.html" class="btn btn-outline btn-sm"
-                    style="border-color:var(--accent);color:var(--accent)"><i class="fas fa-cog"></i> Admin</a>
-                <a href="login.html" class="btn btn-primary btn-sm">Sign In</a>
+
                 <button class="hamburger" id="hamburger" aria-label="Toggle menu"
                     aria-expanded="false"><span></span><span></span><span></span></button>
             </div>
@@ -162,8 +160,8 @@
                                 <label for="newsletter-opt" style="font-size:.88rem">Subscribe me to the weekly herbal
                                     newsletter.</label>
                             </div>
-                            <button type="submit" class="btn btn-primary btn-lg w-full">Send Message <i
-                                    class="fas fa-paper-plane"></i></button>
+                            <button type="submit" class="btn btn-primary btn-lg w-full justify-content-center">Send
+                                Message <i class="fas fa-paper-plane"></i></button>
                         </form>
                     </div>
 
