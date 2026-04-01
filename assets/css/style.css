@@ -1012,8 +1012,12 @@ textarea.form-control {
   flex: 1;
 }
 
+.newsletter-form input {
+  background: var(--surface);
+}
+
 .newsletter-form .form-control::placeholder {
-  color: #fff;
+  color: var(--text-muted);
 }
 
 @media(max-width:540px) {
