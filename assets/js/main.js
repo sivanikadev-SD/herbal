@@ -71,11 +71,11 @@ document.addEventListener('DOMContentLoaded', () => {
     rtlItem.type = 'button';
     rtlItem.className = 'mobile-action-item';
     const isRtl = document.documentElement.getAttribute('dir') === 'rtl';
-    rtlItem.innerHTML = isRtl ? '<i class="fas fa-language"></i> Switch to LTR' : '<i class="fas fa-language"></i> Switch to RTL';
+    rtlItem.innerHTML = isRtl ? '<i class="fas fa-arrow-right-arrow-left"></i> Switch to LTR' : '<i class="fas fa-arrow-right-arrow-left"></i> Switch to RTL';
     rtlItem.addEventListener('click', () => {
       const d = getDir() === 'rtl' ? 'ltr' : 'rtl';
       applyDir(d);
-      rtlItem.innerHTML = d === 'rtl' ? '<i class="fas fa-language"></i> Switch to LTR' : '<i class="fas fa-language"></i> Switch to RTL';
+      rtlItem.innerHTML = d === 'rtl' ? '<i class="fas fa-arrow-right-arrow-left"></i> Switch to LTR' : '<i class="fas fa-arrow-right-arrow-left"></i> Switch to RTL';
     });
 
     const signInItem = document.createElement('a');
